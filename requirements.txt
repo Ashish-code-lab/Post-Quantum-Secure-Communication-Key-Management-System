@@ -1,0 +1,10 @@
+# cryptography >= 46 bundles OpenSSL with ML-KEM TLS groups and ML-DSA.
+# 50.0.2 ships OpenSSL 4.0.3.
+cryptography==50.0.2
+pyOpenSSL==26.4.0
+service-identity==26.1.0
+# transitive
+attrs==26.1.0
+cffi==2.1.1
+pycparser==3.12
+typing_extensions==4.16.0

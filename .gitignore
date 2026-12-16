@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+# private keys and generated certificates
+certs/
+*.key
+*_shared_secret.txt
+deploy/
+node/
+logs/

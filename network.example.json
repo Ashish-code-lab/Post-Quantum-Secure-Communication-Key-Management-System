@@ -1,0 +1,174 @@
+{
+  "port": 8443,
+  "keys": {
+    "default_size": 256,
+    "min_size": 64,
+    "max_size": 1024,
+    "max_per_request": 128,
+    "max_stored": 100000,
+    "ttl_seconds": 3600
+  },
+  "peer_check_interval": 30,
+  "nodes": [
+    {
+      "name": "PC01",
+      "address": "192.168.1.11"
+    },
+    {
+      "name": "PC02",
+      "address": "192.168.1.12"
+    },
+    {
+      "name": "PC03",
+      "address": "192.168.1.13"
+    },
+    {
+      "name": "PC04",
+      "address": "192.168.1.14"
+    },
+    {
+      "name": "PC05",
+      "address": "192.168.1.15"
+    },
+    {
+      "name": "PC06",
+      "address": "192.168.1.16"
+    },
+    {
+      "name": "PC07",
+      "address": "192.168.1.17"
+    },
+    {
+      "name": "PC08",
+      "address": "192.168.1.18"
+    },
+    {
+      "name": "PC09",
+      "address": "192.168.1.19"
+    },
+    {
+      "name": "PC10",
+      "address": "192.168.1.20"
+    },
+    {
+      "name": "PC11",
+      "address": "192.168.1.21"
+    },
+    {
+      "name": "PC12",
+      "address": "192.168.1.22"
+    },
+    {
+      "name": "PC13",
+      "address": "192.168.1.23"
+    },
+    {
+      "name": "PC14",
+      "address": "192.168.1.24"
+    },
+    {
+      "name": "PC15",
+      "address": "192.168.1.25"
+    },
+    {
+      "name": "PC16",
+      "address": "192.168.1.26"
+    },
+    {
+      "name": "PC17",
+      "address": "192.168.1.27"
+    },
+    {
+      "name": "PC18",
+      "address": "192.168.1.28"
+    },
+    {
+      "name": "PC19",
+      "address": "192.168.1.29"
+    },
+    {
+      "name": "PC20",
+      "address": "192.168.1.30"
+    },
+    {
+      "name": "PC21",
+      "address": "192.168.1.31"
+    },
+    {
+      "name": "PC22",
+      "address": "192.168.1.32"
+    },
+    {
+      "name": "PC23",
+      "address": "192.168.1.33"
+    },
+    {
+      "name": "PC24",
+      "address": "192.168.1.34"
+    },
+    {
+      "name": "PC25",
+      "address": "192.168.1.35"
+    },
+    {
+      "name": "PC26",
+      "address": "192.168.1.36"
+    },
+    {
+      "name": "PC27",
+      "address": "192.168.1.37"
+    },
+    {
+      "name": "PC28",
+      "address": "192.168.1.38"
+    },
+    {
+      "name": "PC29",
+      "address": "192.168.1.39"
+    },
+    {
+      "name": "PC30",
+      "address": "192.168.1.40"
+    },
+    {
+      "name": "PC31",
+      "address": "192.168.1.41"
+    },
+    {
+      "name": "PC32",
+      "address": "192.168.1.42"
+    },
+    {
+      "name": "PC33",
+      "address": "192.168.1.43"
+    },
+    {
+      "name": "PC34",
+      "address": "192.168.1.44"
+    },
+    {
+      "name": "PC35",
+      "address": "192.168.1.45"
+    },
+    {
+      "name": "PC36",
+      "address": "192.168.1.46"
+    },
+    {
+      "name": "PC37",
+      "address": "192.168.1.47"
+    },
+    {
+      "name": "PC38",
+      "address": "192.168.1.48"
+    },
+    {
+      "name": "PC39",
+      "address": "192.168.1.49"
+    },
+    {
+      "name": "PC40",
+      "address": "192.168.1.50"
+    }
+  ]
+}

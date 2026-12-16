@@ -1,0 +1,21 @@
+# OpenSSL policy loaded by pqtls.py (via OPENSSL_CONF, only while pqtls initialises).
+# Every TLS context in the process gets these defaults.
+
+openssl_conf = pqtls_init
+
+[pqtls_init]
+ssl_conf = pqtls_ssl
+
+[pqtls_ssl]
+system_default = pqtls_defaults
+
+[pqtls_defaults]
+MinProtocol = TLSv1.3
+MaxProtocol = TLSv1.3
+# Only ML-KEM (FIPS 203) key-exchange groups. pqtls.py validates the list and
+# exports it as PQTLS_GROUPS before OpenSSL reads this file.
+Groups = $ENV::PQTLS_GROUPS
+# 256-bit symmetric ciphers only (keeps a security margin against Grover).
+Ciphersuites = TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256
+# No session tickets: every connection does a fresh ML-KEM key exchange.
+NumTickets = 0
